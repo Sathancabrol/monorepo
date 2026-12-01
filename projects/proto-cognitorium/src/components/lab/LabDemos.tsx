@@ -26,14 +26,20 @@ export const StroopDemo: React.FC = () => {
   };
   const [trial, setTrial] = useState(() => makeTrial('congruent'));
   const [t0, setT0] = useState(() => performance.now());
-  const [log, setLog] = useState<{ kind: string; ms: number; ok: boolean }[]>([]);
+  const [log, setLog] = useState<{
+    trialIndex: number; kind: string; ms: number; ok: boolean;
+    word: string; ink: string; expectedResponse: string; response: string;
+  }[]>([]);
+  const [startedAt, setStartedAt] = useState<string | null>(null);
 
   const stats = useMemo(() => {
     const by = (k: string) => log.filter((x) => x.kind === k && x.ok).map((x) => x.ms);
-    const c = median(by('congruent'));
-    const i = median(by('incongruent'));
-    const err = log.length ? Math.round((100 * log.filter((x) => !x.ok).length) / log.length) : 0;
-    return { c, i, score: i && c ? i - c : 0, n: log.length, err };
+    const congruent = by('congruent');
+    const incongruent = by('incongruent');
+    const c = congruent.length ? median(congruent) : null;
+    const i = incongruent.length ? median(incongruent) : null;
+    const err = log.length ? Math.round((100 * log.filter((x) => !x.ok).length) / log.length) : null;
+    return { c, i, score: i !== null && c !== null ? i - c : null, n: log.length, err };
   }, [log]);
 
   const next = (kind?: 'congruent' | 'incongruent' | 'neutre') => {
@@ -42,16 +48,60 @@ export const StroopDemo: React.FC = () => {
     setT0(performance.now());
   };
 
+  const startSession = () => {
+    setLog([]);
+    setStartedAt(new Date().toISOString());
+    next();
+  };
+
+  const exportSession = () => {
+    if (!startedAt || !log.length) return;
+    const payload = {
+      schemaVersion: '1.0',
+      protocolId: 'COG-ATT-STROOP-001',
+      protocolVersion: 'stroop-demo-1.0',
+      status: 'educational_demo_not_validated',
+      startedAt,
+      exportedAt: new Date().toISOString(),
+      timing: 'performance.now; button input; not calibrated to display onset',
+      limitations: ['Uncontrolled duration and number of trials', 'Random conditions without balancing', 'No psychometric norms or individual inference'],
+      trials: log,
+      descriptiveStatistics: stats
+    };
+    const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement('a');
+    link.href = url;
+    link.download = 'protocog-stroop-demo.json';
+    document.body.appendChild(link);
+    link.click();
+    link.remove();
+    window.setTimeout(() => URL.revokeObjectURL(url), 1000);
+  };
+
   return (
     <div className="space-y-3">
+      <div className="flex flex-wrap gap-2">
+        <button type="button" className={primary}
+          onClick={() => { if (!log.length || window.confirm('Effacer les essais de cette session ?')) startSession(); }}>
+          {startedAt ? 'Nouvelle session' : 'Démarrer la session'}
+        </button>
+        <button type="button" className={btn} disabled={!log.length} onClick={exportSession}>
+          Exporter les essais (JSON)
+        </button>
+      </div>
+      <p className="text-xs text-slate-400">
+        Démonstration pédagogique, non étalonnée : mesures descriptives uniquement, sans score d’aptitude.
+        Les temps incluent les limites du navigateur et du périphérique.
+      </p>
       <p className="text-xs text-slate-400">
         Nomme la <strong className="text-white">couleur d’encre</strong>. VI : congruence (congruent / incongruent / neutre).
       </p>
       <div className="rounded-2xl bg-black/50 py-10 text-center">
         <div className="text-5xl font-black tracking-widest" style={{ color: trial.color }}>
-          {trial.word}
+          {startedAt ? trial.word : '—'}
         </div>
-        <div className="text-[10px] text-slate-500 mt-3">{trial.kind}</div>
+        <div className="text-[10px] text-slate-500 mt-3">{startedAt ? 'Réponds par la couleur' : 'Démarre la session'}</div>
       </div>
       <div className="grid grid-cols-4 gap-2">
         {palette.map((p) => (
@@ -59,8 +109,14 @@ export const StroopDemo: React.FC = () => {
             key={p.name}
             type="button"
             className={btn}
+            disabled={!startedAt}
             onClick={() => {
-              setLog((prev) => [...prev, { kind: trial.kind, ms: Math.round(performance.now() - t0), ok: p.name === trial.name }]);
+              if (!startedAt) return;
+              const ms = Math.round(performance.now() - t0);
+              setLog((prev) => [...prev, {
+                trialIndex: prev.length + 1, kind: trial.kind, ms, ok: p.name === trial.name,
+                word: trial.word, ink: trial.color, expectedResponse: trial.name, response: p.name
+              }]);
               next();
             }}
           >
@@ -71,9 +127,9 @@ export const StroopDemo: React.FC = () => {
       {stats.n > 0 && (
         <div className="grid grid-cols-4 gap-2 text-center text-[11px]">
           <div className="rounded-xl bg-white/5 p-2">n={stats.n}</div>
-          <div className="rounded-xl bg-white/5 p-2">RT cong. {stats.c} ms</div>
-          <div className="rounded-xl bg-white/5 p-2">RT inc. {stats.i} ms</div>
-          <div className="rounded-xl bg-white/5 p-2 text-amber-300">Stroop {stats.score} ms · err {stats.err}%</div>
+          <div className="rounded-xl bg-white/5 p-2">RT cong. {stats.c === null ? '—' : stats.c + ' ms'}</div>
+          <div className="rounded-xl bg-white/5 p-2">RT inc. {stats.i === null ? '—' : stats.i + ' ms'}</div>
+          <div className="rounded-xl bg-white/5 p-2 text-amber-300">Interférence {stats.score === null ? '—' : stats.score + ' ms'} · err {stats.err}%</div>
         </div>
       )}
     </div>
