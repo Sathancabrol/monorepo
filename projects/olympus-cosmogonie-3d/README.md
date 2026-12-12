@@ -1,4 +1,4 @@
-# OLYMPUS — Cosmogonie 3D · V0.1
+# OLYMPUS — Cosmogonie 3D · V0.2
 
 Prototype WebGL autonome, en lecture seule. Ne modifie pas SOL, Cosmos, Hermes, le shell commun ni les branches stables.
 
@@ -34,7 +34,7 @@ Conserver la licence MIT avec toute redistribution du fichier tiers. Le module n
 - Direction artistique de référence (bibliothèque utilisateur, non republiée) : Interface pixel-art de la cité céleste OLYMPUS.png ; Entité cosmique de métal liquide.png ; Mindmap-Olympus.png.
 - Vue Mont Olympe : cité flottante, architecture gréco-romaine, dômes, temples, forge, porte des Enfers, cascades ; coordonnées relatives issues du plan 2D.
 - Vue cosmologique : VOID (espace sans temps), tuyauterie (infrastructure), Plombier (intervention), CRONOS (temps/flow issu du courant), Laplace, Sathyr (second envoyé), SOL (incarnation locale 3D). Les dimensions sont des niveaux de représentation, pas des plans divins. Les liens de cette vue sont schématiques, pas une hiérarchie exhaustive ; CRONOS n'est pas présenté comme autorité absolue.
-- Les formes low-poly sont des placeholders artistiques, pas les modèles définitifs ni une conversion 3D des portraits historiques. Le registre de la cité n'est pas le registre cosmologique complet de 55 entités.
+- Les formes low-poly sont des placeholders artistiques, pas les modèles définitifs ni une conversion 3D des portraits historiques. Le registre de la cité est distinct du registre historique de 55 entités, intégré en V0.2 dans le Panthéon (hors utilisateur et entités dynamiques).
 
 ## Connexion réelle
 
@@ -45,7 +45,7 @@ Contrat : `{places: {...}, agents: [...], drama: {beats: [...]}, chronique: [...
 ## Consignes pour agents développeurs
 
 1. Préserver la branche stable et le canon source. Ne pas inventer d'activité, de rôle, d'autorité ni de preuve.
-2. Ajouter la représentation des 55 entités à partir d'un inventaire vérifié avant d'étendre la hiérarchie ; ne pas créer de doublons SOL/Sol ou Hadès/Pluton.
+2. Conserver le registre historique des 55 entités extrait de bodies.py, sans doublons SOL/Sol ou Hadès/Pluton ; vérifier toute nouvelle entité avant extension.
 3. Rechercher les artworks de référence et produire des modèles GLB/GLTF optimisés avec provenance et licences. Ne pas écraser les originaux.
 4. Ajouter une navigation personnage à la troisième personne, les portails vers modules existants, et le suivi de missions Hermes uniquement après vérification des contrats.
 5. Conserver un mode léger pour i5-10300H, GTX 1650 4 Go et 8 Go RAM (objectif 30 FPS, pas de benchmark mesuré). Inférence indépendante du rendu.
@@ -54,3 +54,15 @@ Contrat : `{places: {...}, agents: [...], drama: {beats: [...]}, chronique: [...
 ## Contrôles
 
 Glisser : orbiter. Maj+glisser : déplacer. Molette : zoom. Clic sur lieu ou personnage : inspecter. Clic dans liste : focus caméra. Flèches et +/- lorsque le canvas a le focus. Boutons Mont Olympe / Cosmogonie : changer de vue. Vue générale : réinitialiser caméra.
+
+## V0.2 — 12 décembre 2026
+
+- Panthéon : 55 corps et entités (15 entrées principales, 40 satellites et cours), extraits du dictionnaire BODIES de [cosmos/bodies.py](https://github.com/Sathancabrol/ETAT-DE-LART-PSYCHOLOGIE/blob/feat/sathyr-optional-interjections-2026-11-12/cosmos/bodies.py). Le souverain utilisateur est exclu de ce total. Les liens ne représentent que les rattachements déclarés. Le registre ne recense pas les agents créés dynamiquement. Cerbère reste dans la cité comme dans olympus.py.
+- Exploration : avatar utilisateur distinct des agents, ZQSD/WASD, orientation caméra, limite de plateforme, collisions rectangulaires simplifiées et sortie Échap.
+- Décor procédural : fontaine, allées, ornements, étendards ; attributs distinctifs de Sol, Thémis, Mars, Dikè, Métatron et Hadès. Pas de conversion GLB des portraits originaux.
+- Recherche insensible aux accents, inspection des rôles historiques même sans connexion ; validation des snapshots et effacement des données à la déconnexion.
+- Profil léger (30 FPS maximum visés, résolution plafonnée à 1x), normal (60 FPS visés, résolution 1,5x maximum), compteur mesuré FPS/appels de rendu. Aucun benchmark sur GTX 1650.
+
+### Validation
+
+14 vérifications exécutées avec la vraie bibliothèque Three.js r158 et un DOM/WebGLRenderer simulé, incluant la construction géométrique, les 21 avatars, les 15 lieux, les 55 entrées uniques, les changements de vue, la recherche, l'inspection, le déplacement clavier, Échap, le rejet de cinq JSON invalides, la déconnexion et la boucle de rendu. Reproduire après téléchargement local de la dépendance : `node smoke-test.cjs`. Aucun GPU ni rendu pixel n'a été testé. API réelle non connectée. Accès réseau brut depuis l'environnement de test indisponible : la preview navigateur reste à vérifier. Les données de test restent isolées du système réel.
