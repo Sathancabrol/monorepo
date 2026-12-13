@@ -278,6 +278,8 @@ export default function App() {
             </div>
           </div>
 
+          {/* Connected 3D presence (separate from the scripted archive) */}
+          <a href="./presence.html" className="pointer-events-auto px-3 py-2 rounded-xl border border-violet-500/60 bg-neutral-950/80 text-xs text-violet-200">CRONOS · Présence 3D</a>
           {/* Upper Action Controls */}
           <ObservationControls
             perspective={perspective}
