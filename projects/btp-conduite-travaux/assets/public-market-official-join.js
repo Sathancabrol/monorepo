@@ -1,0 +1,23 @@
+/* Additive offline join; original graph and official snapshots are retained. */
+(function(){
+"use strict";
+function integrate(g,imports){
+const nodes=g.nodes.slice(),edges=g.edges.slice(),byId=new Map(nodes.map(n=>[n.id,n])),siren=new Map(nodes.filter(n=>n.type==="organisation"&&n.siren).map(n=>[n.siren,n])),siret=new Map(nodes.filter(n=>n.type==="établissement"&&n.siret).map(n=>[n.siret,n])),keys=new Map(),es=new Set(edges.map(e=>[e.source,e.target,e.relation].join("|")));
+const norm=s=>String(s??"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+const territory=new Map(nodes.filter(n=>n.type==="territoire").map(n=>[norm(n.label),n]));
+function add(type,key,label,fields={}){if(keys.has(key))return keys.get(key);let id="official-"+type+"-"+key;if(byId.has(id))throw Error("Duplicate ID "+id);let n={id,type,label,...fields};nodes.push(n);byId.set(id,n);keys.set(key,n);return n}
+function link(a,b,relation){const k=[a.id,b.id,relation].join("|");if(!es.has(k)){edges.push({source:a.id,target:b.id,relation});es.add(k)}}
+function company(id,label){if(!siren.has(id))siren.set(id,add("organisation","siren-"+id,label||"Entreprise SIREN "+id,{siren:id,url:"https://annuaire-entreprises.data.gouv.fr/entreprise/"+id}));return siren.get(id)}
+function establishment(id,label){if(!siret.has(id))siret.set(id,add("établissement","siret-"+id,label||"Établissement SIRET "+id,{siret:id,url:"https://annuaire-entreprises.data.gouv.fr/etablissement/"+id}));return siret.get(id)}
+const stats={companies:new Set(),establishments:new Set(),contracts:0,links:0};
+const root=nodes[0],ann=add("source","annuaire","Annuaire des entreprises — données officielles",{url:"https://recherche-entreprises.api.gouv.fr/"}),decp=add("source","decp","DECP — données officielles",{url:"https://data.economie.gouv.fr/explore/dataset/decp-2022-marches-valides/"});link(root,ann,"source officielle");link(root,decp,"source officielle");
+for(const batch of imports.filter(b=>String(b.source).includes("recherche-entreprises")))for(const v of batch.rows){if(!/^\d{9}$/.test(v.siren))continue;let o=company(v.siren,v.nom);let f=add("statistique","annuaire-"+v.siren,"Fiche officielle — "+v.nom,{...v,etablissements:undefined,date_import:batch.date,source:batch.source});link(o,f,"fiche administrative");link(ann,f,"enregistrement publié");stats.companies.add(v.siren);
+for(const a of v.etablissements||[]){if(!/^\d{14}$/.test(a.siret))continue;let t=establishment(a.siret,v.nom+" — "+a.ville),d=add("statistique","annuaire-"+a.siret,"Fiche établissement — "+v.nom+" — "+a.ville,{...a,date_import:batch.date,source:batch.source});link(o,t,"établissement actif selon Annuaire");link(t,d,"fiche administrative");stats.establishments.add(a.siret);let geo=territory.get(norm(a.ville));if(geo)link(t,geo,"implantation publiée");if(a.naf)link(t,add("naf","naf-"+a.naf,a.naf,{code:a.naf}),"activité principale publiée")}}
+const knownBuyer={"21340108600017":"Ville de Frontignan","21340108600094":"Ville de Frontignan","20006635500013":"Sète Agglopôle Méditerranée"};
+for(const batch of imports.filter(b=>String(b.source).includes("data.economie.gouv.fr")))for(const x of batch.rows){const key=[x.acheteur_id,x.id,x.codecpv,x.titulaire_id_1].join("|");let m=add("marché","decp-"+key,x.objet||x.id,{official:x,amount:x.montant,amountType:"montant déclaré DECP, non assimilable à une dépense",date_import:batch.date,source:batch.source});stats.contracts++;link(decp,m,"enregistrement publié");let buyer=add("acheteur","buyer-"+x.acheteur_id,knownBuyer[x.acheteur_id]||"Acheteur "+x.acheteur_id,{siret:x.acheteur_id});link(buyer,m,"acheteur déclaré");let old=nodes.find(n=>n.type==="acheteur"&&n.label===knownBuyer[x.acheteur_id]);if(old&&old!==buyer)link(old,buyer,"identifiant acheteur interrogé");for(let j=1;j<=3;j++){let id=String(x["titulaire_id_"+j]||"");if(!/^\d{14}$/.test(id))continue;let t=establishment(id),o=company(id.slice(0,9));link(o,t,"identifiant établissement");link(m,t,"titulaire déclaré DECP");stats.links++}let cpv=nodes.find(n=>n.type==="cpv"&&n.cpv===String(x.codecpv||"").slice(0,2));if(cpv)link(m,cpv,"division CPV déclarée")}
+if(new Set(nodes.map(n=>n.id)).size!==nodes.length||edges.some(e=>!byId.has(e.source)||!byId.has(e.target)))throw Error("Integrity failure");
+return {...g,nodes,edges,officialImport:{companies:stats.companies.size,establishments:stats.establishments.size,contracts:stats.contracts,links:stats.links}};
+}
+window.BTPIntegrateOfficial=integrate;
+if(window.BTP_PUBLIC_MARKET_GRAPH&&window.BTP_OFFICIAL_IMPORTS){try{window.BTP_PUBLIC_MARKET_GRAPH=integrate(window.BTP_PUBLIC_MARKET_GRAPH,window.BTP_OFFICIAL_IMPORTS)}catch(e){window.BTP_IMPORT_ERROR=String(e);console.error(e)}}
+})();
