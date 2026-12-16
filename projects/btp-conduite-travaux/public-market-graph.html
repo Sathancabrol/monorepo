@@ -6,8 +6,8 @@ const G=window.BTP_PUBLIC_MARKET_GRAPH, $=id=>document.getElementById(id);
 if(!G)throw Error("Données du graphe absentes");
 const by=new Map(G.nodes.map(n=>[n.id,n])),adj=new Map(G.nodes.map(n=>[n.id,[]]));
 for(const e of G.edges){if(!by.has(e.source)||!by.has(e.target))throw Error("Relation orpheline");adj.get(e.source).push({id:e.target,e});adj.get(e.target).push({id:e.source,e})}
-const colors={"racine":"#67d8eb","cpv":"#719bea","domaine":"#9d87eb","spécialité":"#d6a85b","organisation":"#5bd3ad","acheteur":"#56a9e3","territoire":"#a8c7d8","marché":"#f5a46f","projet":"#e68cba","rôle":"#b9a2c8","source":"#a0a9b5","établissement":"#91d5c3"};
-const norm=s=>String(s??"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();let focus=G.nodes[0].id,zoom=1,pan=[0,0],drag=null;
+const colors={"statistique":"#f0d071","naf":"#a6b9f4","ressource":"#7bc6c1","opportunité":"#e6a3cd","racine":"#67d8eb","cpv":"#719bea","domaine":"#9d87eb","spécialité":"#d6a85b","organisation":"#5bd3ad","acheteur":"#56a9e3","territoire":"#a8c7d8","marché":"#f5a46f","projet":"#e68cba","rôle":"#b9a2c8","source":"#a0a9b5","établissement":"#91d5c3"};
+const norm=s=>String(s??"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();let focus=G.nodes[0].id,zoom=.55,pan=[0,0],drag=null;
 const svg=$("map"),NS="http://www.w3.org/2000/svg";
 function el(tag,attrs,parent){const n=document.createElementNS(NS,tag);for(const [k,v] of Object.entries(attrs))n.setAttribute(k,v);parent.append(n);return n}
 function txt(parent,s,attrs){const t=el("text",attrs,parent);t.textContent=s;return t}
