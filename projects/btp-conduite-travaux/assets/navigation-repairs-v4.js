@@ -78,3 +78,5 @@ function init(){
 }
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",init);else init();
 })();
+/* Public market graph — additive navigation, no replacement of existing views. */
+(function(){function init(){const anchor=[...document.querySelectorAll(".drawer-nav-item")].find(b=>String(b.getAttribute("onclick")).includes("legal_vault"));if(!anchor||document.getElementById("btp-public-market-graph-link"))return;const b=document.createElement("button");b.id="btp-public-market-graph-link";b.className=anchor.className;b.textContent="Graphe économique & commande publique";b.onclick=()=>{location.href="public-market-graph.html"};anchor.insertAdjacentElement("afterend",b)}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",init);else init()})();
