@@ -1,5 +1,5 @@
 window.BTP_PUBLIC_MARKET_GRAPH = {
-  "version": "1.0",
+  "version": "1.1",
   "date": "2026-12-16",
   "scope": "Synthèse de la discussion; classification éditoriale liée aux divisions CPV, non extraction exhaustive officielle",
   "nodes": [
@@ -2655,6 +2655,977 @@ window.BTP_PUBLIC_MARKET_GRAPH = {
       "label": "SPIE Industrie — 84460672300022",
       "siret": "84460672300022",
       "evidence": "SIRET rapporté dans la discussion"
+    },
+    {
+      "id": "domaine-419",
+      "type": "domaine",
+      "label": "Économie nationale BTP"
+    },
+    {
+      "id": "statistique-420",
+      "type": "statistique",
+      "label": "Construction de bâtiments — France 2024",
+      "count": 53392,
+      "ca_milliards_eur": 83.49,
+      "evidence": "Chiffres rapportés dans la discussion du 5–16 décembre 2026; non revérifiés dans cette opération"
+    },
+    {
+      "id": "statistique-421",
+      "type": "statistique",
+      "label": "Routes et voies ferrées — France 2024",
+      "count": 1106,
+      "ca_milliards_eur": 49.44,
+      "evidence": "Chiffres rapportés dans la discussion du 5–16 décembre 2026; non revérifiés dans cette opération"
+    },
+    {
+      "id": "statistique-422",
+      "type": "statistique",
+      "label": "Réseaux et lignes — France 2024",
+      "count": 1727,
+      "ca_milliards_eur": 13.67,
+      "evidence": "Chiffres rapportés dans la discussion du 5–16 décembre 2026; non revérifiés dans cette opération"
+    },
+    {
+      "id": "statistique-423",
+      "type": "statistique",
+      "label": "Autres ouvrages de génie civil — France 2024",
+      "count": 1651,
+      "ca_milliards_eur": 6.22,
+      "evidence": "Chiffres rapportés dans la discussion du 5–16 décembre 2026; non revérifiés dans cette opération"
+    },
+    {
+      "id": "statistique-424",
+      "type": "statistique",
+      "label": "Démolition et préparation — France 2024",
+      "count": 26911,
+      "ca_milliards_eur": 18.38,
+      "evidence": "Chiffres rapportés dans la discussion du 5–16 décembre 2026; non revérifiés dans cette opération"
+    },
+    {
+      "id": "statistique-425",
+      "type": "statistique",
+      "label": "Installations électriques et plomberie — France 2024",
+      "count": 163702,
+      "ca_milliards_eur": 94.67,
+      "evidence": "Chiffres rapportés dans la discussion du 5–16 décembre 2026; non revérifiés dans cette opération"
+    },
+    {
+      "id": "statistique-426",
+      "type": "statistique",
+      "label": "Finition — France 2024",
+      "count": 210180,
+      "ca_milliards_eur": 63.58,
+      "evidence": "Chiffres rapportés dans la discussion du 5–16 décembre 2026; non revérifiés dans cette opération"
+    },
+    {
+      "id": "statistique-427",
+      "type": "statistique",
+      "label": "Autres travaux spécialisés — France 2024",
+      "count": 141488,
+      "ca_milliards_eur": 73.81,
+      "evidence": "Chiffres rapportés dans la discussion du 5–16 décembre 2026; non revérifiés dans cette opération"
+    },
+    {
+      "id": "statistique-428",
+      "type": "statistique",
+      "label": "Construction France 2024",
+      "entreprises": 600157,
+      "ca_milliards_eur": 403.254,
+      "effectifs_etp": 1587468,
+      "valeur_ajoutee_milliards": 130.1,
+      "evidence": "Chiffres rapportés dans la discussion du 5–16 décembre 2026; non revérifiés dans cette opération"
+    },
+    {
+      "id": "statistique-429",
+      "type": "statistique",
+      "label": "Microentreprises — France 2024",
+      "count": 574158,
+      "ca_milliards_eur": 110.712,
+      "evidence": "Chiffres rapportés dans la discussion du 5–16 décembre 2026; non revérifiés dans cette opération"
+    },
+    {
+      "id": "statistique-430",
+      "type": "statistique",
+      "label": "PME hors micro — France 2024",
+      "count": 25528,
+      "ca_milliards_eur": 131.978,
+      "evidence": "Chiffres rapportés dans la discussion du 5–16 décembre 2026; non revérifiés dans cette opération"
+    },
+    {
+      "id": "statistique-431",
+      "type": "statistique",
+      "label": "ETI et grandes entreprises — France 2024",
+      "count": 471,
+      "ca_milliards_eur": 160.564,
+      "evidence": "Chiffres rapportés dans la discussion du 5–16 décembre 2026; non revérifiés dans cette opération"
+    },
+    {
+      "id": "domaine-432",
+      "type": "domaine",
+      "label": "Budget municipal 2026"
+    },
+    {
+      "id": "statistique-433",
+      "type": "statistique",
+      "label": "Budget initial Frontignan 2026",
+      "budget_eur": 52360000,
+      "equipement_eur": 9100000,
+      "evidence": "Chiffres rapportés dans la discussion du 5–16 décembre 2026; non revérifiés dans cette opération"
+    },
+    {
+      "id": "statistique-434",
+      "type": "statistique",
+      "label": "Terres Blanches — enveloppe 2026",
+      "amount": 2250000,
+      "amountType": "budget annoncé, non contrat",
+      "evidence": "Chiffres rapportés dans la discussion du 5–16 décembre 2026; non revérifiés dans cette opération"
+    },
+    {
+      "id": "statistique-435",
+      "type": "statistique",
+      "label": "Quai Voltaire prolongé — enveloppe 2026",
+      "amount": 1800000,
+      "amountType": "budget annoncé, non contrat",
+      "evidence": "Chiffres rapportés dans la discussion du 5–16 décembre 2026; non revérifiés dans cette opération"
+    },
+    {
+      "id": "statistique-436",
+      "type": "statistique",
+      "label": "Cœur de ville — enveloppe 2026",
+      "amount": 1200000,
+      "amountType": "budget annoncé, non contrat",
+      "evidence": "Chiffres rapportés dans la discussion du 5–16 décembre 2026; non revérifiés dans cette opération"
+    },
+    {
+      "id": "statistique-437",
+      "type": "statistique",
+      "label": "Modernisation énergétique — enveloppe 2026",
+      "amount": 895000,
+      "amountType": "budget annoncé, non contrat",
+      "evidence": "Chiffres rapportés dans la discussion du 5–16 décembre 2026; non revérifiés dans cette opération"
+    },
+    {
+      "id": "statistique-438",
+      "type": "statistique",
+      "label": "Maison Mathieu — enveloppe 2026",
+      "amount": 397000,
+      "amountType": "budget annoncé, non contrat",
+      "evidence": "Chiffres rapportés dans la discussion du 5–16 décembre 2026; non revérifiés dans cette opération"
+    },
+    {
+      "id": "statistique-439",
+      "type": "statistique",
+      "label": "PEM — enveloppe 2026",
+      "amount": 350000,
+      "amountType": "budget annoncé, non contrat",
+      "evidence": "Chiffres rapportés dans la discussion du 5–16 décembre 2026; non revérifiés dans cette opération"
+    },
+    {
+      "id": "statistique-440",
+      "type": "statistique",
+      "label": "Toitures — enveloppe 2026",
+      "amount": 240000,
+      "amountType": "budget annoncé, non contrat",
+      "evidence": "Chiffres rapportés dans la discussion du 5–16 décembre 2026; non revérifiés dans cette opération"
+    },
+    {
+      "id": "statistique-441",
+      "type": "statistique",
+      "label": "Police municipale — enveloppe 2026",
+      "amount": 240000,
+      "amountType": "budget annoncé, non contrat",
+      "evidence": "Chiffres rapportés dans la discussion du 5–16 décembre 2026; non revérifiés dans cette opération"
+    },
+    {
+      "id": "statistique-442",
+      "type": "statistique",
+      "label": "Accessibilité — enveloppe 2026",
+      "amount": 200000,
+      "amountType": "budget annoncé, non contrat",
+      "evidence": "Chiffres rapportés dans la discussion du 5–16 décembre 2026; non revérifiés dans cette opération"
+    },
+    {
+      "id": "domaine-443",
+      "type": "domaine",
+      "label": "Tissu économique Frontignan"
+    },
+    {
+      "id": "statistique-444",
+      "type": "statistique",
+      "label": "Nettoyage — établissements Frontignan",
+      "count": 113,
+      "date": "2026-11-01",
+      "evidence": "Chiffres rapportés dans la discussion du 5–16 décembre 2026; non revérifiés dans cette opération"
+    },
+    {
+      "id": "statistique-445",
+      "type": "statistique",
+      "label": "Maçonnerie — établissements Frontignan",
+      "count": 89,
+      "date": "2026-11-01",
+      "evidence": "Chiffres rapportés dans la discussion du 5–16 décembre 2026; non revérifiés dans cette opération"
+    },
+    {
+      "id": "statistique-446",
+      "type": "statistique",
+      "label": "Électricité — établissements Frontignan",
+      "count": 65,
+      "date": "2026-11-01",
+      "evidence": "Chiffres rapportés dans la discussion du 5–16 décembre 2026; non revérifiés dans cette opération"
+    },
+    {
+      "id": "statistique-447",
+      "type": "statistique",
+      "label": "Plomberie et chauffage — établissements Frontignan",
+      "count": 57,
+      "date": "2026-11-01",
+      "evidence": "Chiffres rapportés dans la discussion du 5–16 décembre 2026; non revérifiés dans cette opération"
+    },
+    {
+      "id": "statistique-448",
+      "type": "statistique",
+      "label": "Peinture — établissements Frontignan",
+      "count": 40,
+      "date": "2026-11-01",
+      "evidence": "Chiffres rapportés dans la discussion du 5–16 décembre 2026; non revérifiés dans cette opération"
+    },
+    {
+      "id": "statistique-449",
+      "type": "statistique",
+      "label": "Menuiserie — établissements Frontignan",
+      "count": 36,
+      "date": "2026-11-01",
+      "evidence": "Chiffres rapportés dans la discussion du 5–16 décembre 2026; non revérifiés dans cette opération"
+    },
+    {
+      "id": "statistique-450",
+      "type": "statistique",
+      "label": "Plâtrerie — établissements Frontignan",
+      "count": 21,
+      "date": "2026-11-01",
+      "evidence": "Chiffres rapportés dans la discussion du 5–16 décembre 2026; non revérifiés dans cette opération"
+    },
+    {
+      "id": "statistique-451",
+      "type": "statistique",
+      "label": "Carrelage — établissements Frontignan",
+      "count": 21,
+      "date": "2026-11-01",
+      "evidence": "Chiffres rapportés dans la discussion du 5–16 décembre 2026; non revérifiés dans cette opération"
+    },
+    {
+      "id": "statistique-452",
+      "type": "statistique",
+      "label": "Serrurerie et métallerie — établissements Frontignan",
+      "count": 15,
+      "date": "2026-11-01",
+      "evidence": "Chiffres rapportés dans la discussion du 5–16 décembre 2026; non revérifiés dans cette opération"
+    },
+    {
+      "id": "statistique-453",
+      "type": "statistique",
+      "label": "Terrassement — établissements Frontignan",
+      "count": 10,
+      "date": "2026-11-01",
+      "evidence": "Chiffres rapportés dans la discussion du 5–16 décembre 2026; non revérifiés dans cette opération"
+    },
+    {
+      "id": "statistique-454",
+      "type": "statistique",
+      "label": "Paysage — établissements Frontignan",
+      "count": 10,
+      "date": "2026-11-01",
+      "evidence": "Chiffres rapportés dans la discussion du 5–16 décembre 2026; non revérifiés dans cette opération"
+    },
+    {
+      "id": "domaine-455",
+      "type": "domaine",
+      "label": "Référentiel NAF rév. 2"
+    },
+    {
+      "id": "naf-456",
+      "type": "naf",
+      "label": "41 — Bâtiment",
+      "code": "41"
+    },
+    {
+      "id": "naf-457",
+      "type": "naf",
+      "label": "42 — Génie civil",
+      "code": "42"
+    },
+    {
+      "id": "naf-458",
+      "type": "naf",
+      "label": "43 — Travaux spécialisés",
+      "code": "43"
+    },
+    {
+      "id": "naf-459",
+      "type": "naf",
+      "label": "81.30Z — Paysage",
+      "code": "81.30Z"
+    },
+    {
+      "id": "naf-460",
+      "type": "naf",
+      "label": "81.21Z — Nettoyage courant",
+      "code": "81.21Z"
+    },
+    {
+      "id": "naf-461",
+      "type": "naf",
+      "label": "81.22Z — Autres nettoyages bâtiments",
+      "code": "81.22Z"
+    },
+    {
+      "id": "naf-462",
+      "type": "naf",
+      "label": "81.29A — Désinfection",
+      "code": "81.29A"
+    },
+    {
+      "id": "naf-463",
+      "type": "naf",
+      "label": "81.29B — Autres nettoyages",
+      "code": "81.29B"
+    },
+    {
+      "id": "naf-464",
+      "type": "naf",
+      "label": "71.11Z — Architecture",
+      "code": "71.11Z"
+    },
+    {
+      "id": "naf-465",
+      "type": "naf",
+      "label": "71.12A — Géomètres",
+      "code": "71.12A"
+    },
+    {
+      "id": "naf-466",
+      "type": "naf",
+      "label": "71.12B — Ingénierie",
+      "code": "71.12B"
+    },
+    {
+      "id": "naf-467",
+      "type": "naf",
+      "label": "71.20B — Essais",
+      "code": "71.20B"
+    },
+    {
+      "id": "naf-468",
+      "type": "naf",
+      "label": "77.32Z — Location BTP",
+      "code": "77.32Z"
+    },
+    {
+      "id": "naf-469",
+      "type": "naf",
+      "label": "46.73A — Bois et matériaux",
+      "code": "46.73A"
+    },
+    {
+      "id": "naf-470",
+      "type": "naf",
+      "label": "46.73B — Appareils sanitaires",
+      "code": "46.73B"
+    },
+    {
+      "id": "naf-471",
+      "type": "naf",
+      "label": "46.63Z — Machines BTP",
+      "code": "46.63Z"
+    },
+    {
+      "id": "naf-472",
+      "type": "naf",
+      "label": "23.63Z — Béton prêt à l’emploi",
+      "code": "23.63Z"
+    },
+    {
+      "id": "naf-473",
+      "type": "naf",
+      "label": "08.12Z — Gravières",
+      "code": "08.12Z"
+    },
+    {
+      "id": "naf-474",
+      "type": "naf",
+      "label": "38 — Déchets",
+      "code": "38"
+    },
+    {
+      "id": "naf-475",
+      "type": "naf",
+      "label": "39.00Z — Dépollution",
+      "code": "39.00Z"
+    },
+    {
+      "id": "naf-476",
+      "type": "naf",
+      "label": "49.41B — Transport proximité",
+      "code": "49.41B"
+    },
+    {
+      "id": "naf-477",
+      "type": "naf",
+      "label": "36 — Eau",
+      "code": "36"
+    },
+    {
+      "id": "naf-478",
+      "type": "naf",
+      "label": "37 — Assainissement",
+      "code": "37"
+    },
+    {
+      "id": "domaine-479",
+      "type": "domaine",
+      "label": "Ressources et méthodes chantier"
+    },
+    {
+      "id": "domaine-480",
+      "type": "domaine",
+      "label": "Métiers"
+    },
+    {
+      "id": "ressource-481",
+      "type": "ressource",
+      "label": "Conducteur de travaux",
+      "status": "référentiel proposé, capacité entreprise non attestée"
+    },
+    {
+      "id": "ressource-482",
+      "type": "ressource",
+      "label": "Chef de chantier",
+      "status": "référentiel proposé, capacité entreprise non attestée"
+    },
+    {
+      "id": "ressource-483",
+      "type": "ressource",
+      "label": "Chef d’équipe",
+      "status": "référentiel proposé, capacité entreprise non attestée"
+    },
+    {
+      "id": "ressource-484",
+      "type": "ressource",
+      "label": "Canalisateur",
+      "status": "référentiel proposé, capacité entreprise non attestée"
+    },
+    {
+      "id": "ressource-485",
+      "type": "ressource",
+      "label": "Terrassier",
+      "status": "référentiel proposé, capacité entreprise non attestée"
+    },
+    {
+      "id": "ressource-486",
+      "type": "ressource",
+      "label": "Géomètre",
+      "status": "référentiel proposé, capacité entreprise non attestée"
+    },
+    {
+      "id": "ressource-487",
+      "type": "ressource",
+      "label": "Conducteur d’engins",
+      "status": "référentiel proposé, capacité entreprise non attestée"
+    },
+    {
+      "id": "ressource-488",
+      "type": "ressource",
+      "label": "Maçon VRD",
+      "status": "référentiel proposé, capacité entreprise non attestée"
+    },
+    {
+      "id": "ressource-489",
+      "type": "ressource",
+      "label": "Électricien",
+      "status": "référentiel proposé, capacité entreprise non attestée"
+    },
+    {
+      "id": "ressource-490",
+      "type": "ressource",
+      "label": "Paysagiste",
+      "status": "référentiel proposé, capacité entreprise non attestée"
+    },
+    {
+      "id": "domaine-491",
+      "type": "domaine",
+      "label": "Habilitations"
+    },
+    {
+      "id": "ressource-492",
+      "type": "ressource",
+      "label": "AIPR",
+      "status": "référentiel proposé, capacité entreprise non attestée"
+    },
+    {
+      "id": "ressource-493",
+      "type": "ressource",
+      "label": "SST",
+      "status": "référentiel proposé, capacité entreprise non attestée"
+    },
+    {
+      "id": "ressource-494",
+      "type": "ressource",
+      "label": "CACES",
+      "status": "référentiel proposé, capacité entreprise non attestée"
+    },
+    {
+      "id": "ressource-495",
+      "type": "ressource",
+      "label": "Habilitation électrique",
+      "status": "référentiel proposé, capacité entreprise non attestée"
+    },
+    {
+      "id": "domaine-496",
+      "type": "domaine",
+      "label": "Engins"
+    },
+    {
+      "id": "ressource-497",
+      "type": "ressource",
+      "label": "Pelle",
+      "status": "référentiel proposé, capacité entreprise non attestée"
+    },
+    {
+      "id": "ressource-498",
+      "type": "ressource",
+      "label": "Mini-pelle",
+      "status": "référentiel proposé, capacité entreprise non attestée"
+    },
+    {
+      "id": "ressource-499",
+      "type": "ressource",
+      "label": "Chargeuse",
+      "status": "référentiel proposé, capacité entreprise non attestée"
+    },
+    {
+      "id": "ressource-500",
+      "type": "ressource",
+      "label": "Compacteur",
+      "status": "référentiel proposé, capacité entreprise non attestée"
+    },
+    {
+      "id": "ressource-501",
+      "type": "ressource",
+      "label": "Camion benne",
+      "status": "référentiel proposé, capacité entreprise non attestée"
+    },
+    {
+      "id": "ressource-502",
+      "type": "ressource",
+      "label": "Finisseur",
+      "status": "référentiel proposé, capacité entreprise non attestée"
+    },
+    {
+      "id": "ressource-503",
+      "type": "ressource",
+      "label": "Niveleuse",
+      "status": "référentiel proposé, capacité entreprise non attestée"
+    },
+    {
+      "id": "domaine-504",
+      "type": "domaine",
+      "label": "Matériaux"
+    },
+    {
+      "id": "ressource-505",
+      "type": "ressource",
+      "label": "Béton",
+      "status": "référentiel proposé, capacité entreprise non attestée"
+    },
+    {
+      "id": "ressource-506",
+      "type": "ressource",
+      "label": "Enrobé",
+      "status": "référentiel proposé, capacité entreprise non attestée"
+    },
+    {
+      "id": "ressource-507",
+      "type": "ressource",
+      "label": "Grave",
+      "status": "référentiel proposé, capacité entreprise non attestée"
+    },
+    {
+      "id": "ressource-508",
+      "type": "ressource",
+      "label": "Sable",
+      "status": "référentiel proposé, capacité entreprise non attestée"
+    },
+    {
+      "id": "ressource-509",
+      "type": "ressource",
+      "label": "Bordures",
+      "status": "référentiel proposé, capacité entreprise non attestée"
+    },
+    {
+      "id": "ressource-510",
+      "type": "ressource",
+      "label": "PEHD",
+      "status": "référentiel proposé, capacité entreprise non attestée"
+    },
+    {
+      "id": "ressource-511",
+      "type": "ressource",
+      "label": "PVC",
+      "status": "référentiel proposé, capacité entreprise non attestée"
+    },
+    {
+      "id": "ressource-512",
+      "type": "ressource",
+      "label": "Fonte",
+      "status": "référentiel proposé, capacité entreprise non attestée"
+    },
+    {
+      "id": "domaine-513",
+      "type": "domaine",
+      "label": "Missions"
+    },
+    {
+      "id": "ressource-514",
+      "type": "ressource",
+      "label": "Appel d’offres",
+      "status": "référentiel proposé, capacité entreprise non attestée"
+    },
+    {
+      "id": "ressource-515",
+      "type": "ressource",
+      "label": "Étude de prix",
+      "status": "référentiel proposé, capacité entreprise non attestée"
+    },
+    {
+      "id": "ressource-516",
+      "type": "ressource",
+      "label": "Préparation",
+      "status": "référentiel proposé, capacité entreprise non attestée"
+    },
+    {
+      "id": "ressource-517",
+      "type": "ressource",
+      "label": "DICT",
+      "status": "référentiel proposé, capacité entreprise non attestée"
+    },
+    {
+      "id": "ressource-518",
+      "type": "ressource",
+      "label": "Implantation",
+      "status": "référentiel proposé, capacité entreprise non attestée"
+    },
+    {
+      "id": "ressource-519",
+      "type": "ressource",
+      "label": "Terrassement",
+      "status": "référentiel proposé, capacité entreprise non attestée"
+    },
+    {
+      "id": "ressource-520",
+      "type": "ressource",
+      "label": "Pose réseaux",
+      "status": "référentiel proposé, capacité entreprise non attestée"
+    },
+    {
+      "id": "ressource-521",
+      "type": "ressource",
+      "label": "Contrôle altimétrique",
+      "status": "référentiel proposé, capacité entreprise non attestée"
+    },
+    {
+      "id": "ressource-522",
+      "type": "ressource",
+      "label": "Compactage",
+      "status": "référentiel proposé, capacité entreprise non attestée"
+    },
+    {
+      "id": "ressource-523",
+      "type": "ressource",
+      "label": "Réception",
+      "status": "référentiel proposé, capacité entreprise non attestée"
+    },
+    {
+      "id": "ressource-524",
+      "type": "ressource",
+      "label": "DOE",
+      "status": "référentiel proposé, capacité entreprise non attestée"
+    },
+    {
+      "id": "domaine-525",
+      "type": "domaine",
+      "label": "Documents"
+    },
+    {
+      "id": "ressource-526",
+      "type": "ressource",
+      "label": "DCE",
+      "status": "référentiel proposé, capacité entreprise non attestée"
+    },
+    {
+      "id": "ressource-527",
+      "type": "ressource",
+      "label": "CCTP",
+      "status": "référentiel proposé, capacité entreprise non attestée"
+    },
+    {
+      "id": "ressource-528",
+      "type": "ressource",
+      "label": "CCAP",
+      "status": "référentiel proposé, capacité entreprise non attestée"
+    },
+    {
+      "id": "ressource-529",
+      "type": "ressource",
+      "label": "BPU",
+      "status": "référentiel proposé, capacité entreprise non attestée"
+    },
+    {
+      "id": "ressource-530",
+      "type": "ressource",
+      "label": "DQE",
+      "status": "référentiel proposé, capacité entreprise non attestée"
+    },
+    {
+      "id": "ressource-531",
+      "type": "ressource",
+      "label": "DPGF",
+      "status": "référentiel proposé, capacité entreprise non attestée"
+    },
+    {
+      "id": "ressource-532",
+      "type": "ressource",
+      "label": "RC",
+      "status": "référentiel proposé, capacité entreprise non attestée"
+    },
+    {
+      "id": "ressource-533",
+      "type": "ressource",
+      "label": "Plans",
+      "status": "référentiel proposé, capacité entreprise non attestée"
+    },
+    {
+      "id": "ressource-534",
+      "type": "ressource",
+      "label": "Ordre de service",
+      "status": "référentiel proposé, capacité entreprise non attestée"
+    },
+    {
+      "id": "ressource-535",
+      "type": "ressource",
+      "label": "PV réception",
+      "status": "référentiel proposé, capacité entreprise non attestée"
+    },
+    {
+      "id": "domaine-536",
+      "type": "domaine",
+      "label": "Indicateurs"
+    },
+    {
+      "id": "ressource-537",
+      "type": "ressource",
+      "label": "Rendement",
+      "status": "référentiel proposé, capacité entreprise non attestée"
+    },
+    {
+      "id": "ressource-538",
+      "type": "ressource",
+      "label": "Rotation camion",
+      "status": "référentiel proposé, capacité entreprise non attestée"
+    },
+    {
+      "id": "ressource-539",
+      "type": "ressource",
+      "label": "Volume godet",
+      "status": "référentiel proposé, capacité entreprise non attestée"
+    },
+    {
+      "id": "ressource-540",
+      "type": "ressource",
+      "label": "Déboursé sec",
+      "status": "référentiel proposé, capacité entreprise non attestée"
+    },
+    {
+      "id": "ressource-541",
+      "type": "ressource",
+      "label": "Marge",
+      "status": "référentiel proposé, capacité entreprise non attestée"
+    },
+    {
+      "id": "ressource-542",
+      "type": "ressource",
+      "label": "Temps de cycle",
+      "status": "référentiel proposé, capacité entreprise non attestée"
+    },
+    {
+      "id": "ressource-543",
+      "type": "ressource",
+      "label": "Élévation",
+      "status": "référentiel proposé, capacité entreprise non attestée"
+    },
+    {
+      "id": "ressource-544",
+      "type": "ressource",
+      "label": "Pente",
+      "status": "référentiel proposé, capacité entreprise non attestée"
+    },
+    {
+      "id": "domaine-545",
+      "type": "domaine",
+      "label": "Concurrence et opportunités"
+    },
+    {
+      "id": "statistique-546",
+      "type": "statistique",
+      "label": "Étanchéité Maison des associations — offres reçues",
+      "count": 16,
+      "evidence": "Chiffres rapportés dans la discussion du 5–16 décembre 2026; non revérifiés dans cette opération"
+    },
+    {
+      "id": "statistique-547",
+      "type": "statistique",
+      "label": "Maîtrise d’œuvre voirie — offres reçues",
+      "count": 11,
+      "evidence": "Chiffres rapportés dans la discussion du 5–16 décembre 2026; non revérifiés dans cette opération"
+    },
+    {
+      "id": "statistique-548",
+      "type": "statistique",
+      "label": "Menuiseries extérieures — offres reçues",
+      "count": 10,
+      "evidence": "Chiffres rapportés dans la discussion du 5–16 décembre 2026; non revérifiés dans cette opération"
+    },
+    {
+      "id": "statistique-549",
+      "type": "statistique",
+      "label": "Réhabilitation PSIG — offres reçues",
+      "count": 6,
+      "evidence": "Chiffres rapportés dans la discussion du 5–16 décembre 2026; non revérifiés dans cette opération"
+    },
+    {
+      "id": "statistique-550",
+      "type": "statistique",
+      "label": "Quai Voltaire — offres reçues",
+      "count": 3,
+      "evidence": "Chiffres rapportés dans la discussion du 5–16 décembre 2026; non revérifiés dans cette opération"
+    },
+    {
+      "id": "statistique-551",
+      "type": "statistique",
+      "label": "Entretien paysager — offres reçues",
+      "count": 3,
+      "evidence": "Chiffres rapportés dans la discussion du 5–16 décembre 2026; non revérifiés dans cette opération"
+    },
+    {
+      "id": "statistique-552",
+      "type": "statistique",
+      "label": "Arbres et arbustes — offres reçues",
+      "count": 2,
+      "evidence": "Chiffres rapportés dans la discussion du 5–16 décembre 2026; non revérifiés dans cette opération"
+    },
+    {
+      "id": "statistique-553",
+      "type": "statistique",
+      "label": "Décorations et éclairage — offres reçues",
+      "count": 1,
+      "evidence": "Chiffres rapportés dans la discussion du 5–16 décembre 2026; non revérifiés dans cette opération"
+    },
+    {
+      "id": "statistique-554",
+      "type": "statistique",
+      "label": "Béton — offres reçues",
+      "count": 1,
+      "evidence": "Chiffres rapportés dans la discussion du 5–16 décembre 2026; non revérifiés dans cette opération"
+    },
+    {
+      "id": "statistique-555",
+      "type": "statistique",
+      "label": "Nettoyage intercommunal — offres reçues",
+      "count": 1,
+      "evidence": "Chiffres rapportés dans la discussion du 5–16 décembre 2026; non revérifiés dans cette opération"
+    },
+    {
+      "id": "opportunité-556",
+      "type": "opportunité",
+      "label": "Entretien paysager",
+      "status": "piste qualitative, demande non garantie"
+    },
+    {
+      "id": "opportunité-557",
+      "type": "opportunité",
+      "label": "Débroussaillage",
+      "status": "piste qualitative, demande non garantie"
+    },
+    {
+      "id": "opportunité-558",
+      "type": "opportunité",
+      "label": "Petit VRD",
+      "status": "piste qualitative, demande non garantie"
+    },
+    {
+      "id": "opportunité-559",
+      "type": "opportunité",
+      "label": "Clôtures et mobilier",
+      "status": "piste qualitative, demande non garantie"
+    },
+    {
+      "id": "opportunité-560",
+      "type": "opportunité",
+      "label": "Inspection drone",
+      "status": "piste qualitative, demande non garantie"
+    },
+    {
+      "id": "opportunité-561",
+      "type": "opportunité",
+      "label": "Relevés 3D",
+      "status": "piste qualitative, demande non garantie"
+    },
+    {
+      "id": "opportunité-562",
+      "type": "opportunité",
+      "label": "Gestion numérique du patrimoine",
+      "status": "piste qualitative, demande non garantie"
+    },
+    {
+      "id": "opportunité-563",
+      "type": "opportunité",
+      "label": "Maintenance bâtiment",
+      "status": "piste qualitative, demande non garantie"
+    },
+    {
+      "id": "source-564",
+      "type": "source",
+      "label": "Qualibat",
+      "url": "https://www.qualibat.com/"
+    },
+    {
+      "id": "source-565",
+      "type": "source",
+      "label": "FNTP",
+      "url": "https://www.fntp.fr/"
+    },
+    {
+      "id": "source-566",
+      "type": "source",
+      "label": "FFB",
+      "url": "https://www.ffbatiment.fr/"
+    },
+    {
+      "id": "source-567",
+      "type": "source",
+      "label": "Midi Libre Marchés publics",
+      "url": "https://www.midilibre-marchespublics.com/"
+    },
+    {
+      "id": "source-568",
+      "type": "source",
+      "label": "Annuaire des entreprises",
+      "url": "https://annuaire-entreprises.data.gouv.fr/"
+    },
+    {
+      "id": "source-569",
+      "type": "source",
+      "label": "RGE ADEME",
+      "url": "https://data.ademe.fr/data-fair/api/v1/datasets/liste-des-entreprises-rge-2/lines"
     }
   ],
   "edges": [
@@ -5127,6 +6098,762 @@ window.BTP_PUBLIC_MARKET_GRAPH = {
       "source": "organisation-68",
       "target": "établissement-418",
       "relation": "établissement"
+    },
+    {
+      "source": "racine-1",
+      "target": "domaine-419",
+      "relation": "observatoire"
+    },
+    {
+      "source": "domaine-419",
+      "target": "statistique-420",
+      "relation": "statistique sectorielle"
+    },
+    {
+      "source": "domaine-419",
+      "target": "statistique-421",
+      "relation": "statistique sectorielle"
+    },
+    {
+      "source": "domaine-419",
+      "target": "statistique-422",
+      "relation": "statistique sectorielle"
+    },
+    {
+      "source": "domaine-419",
+      "target": "statistique-423",
+      "relation": "statistique sectorielle"
+    },
+    {
+      "source": "domaine-419",
+      "target": "statistique-424",
+      "relation": "statistique sectorielle"
+    },
+    {
+      "source": "domaine-419",
+      "target": "statistique-425",
+      "relation": "statistique sectorielle"
+    },
+    {
+      "source": "domaine-419",
+      "target": "statistique-426",
+      "relation": "statistique sectorielle"
+    },
+    {
+      "source": "domaine-419",
+      "target": "statistique-427",
+      "relation": "statistique sectorielle"
+    },
+    {
+      "source": "domaine-419",
+      "target": "statistique-428",
+      "relation": "agrégat"
+    },
+    {
+      "source": "domaine-419",
+      "target": "statistique-429",
+      "relation": "taille"
+    },
+    {
+      "source": "domaine-419",
+      "target": "statistique-430",
+      "relation": "taille"
+    },
+    {
+      "source": "domaine-419",
+      "target": "statistique-431",
+      "relation": "taille"
+    },
+    {
+      "source": "territoire-287",
+      "target": "domaine-432",
+      "relation": "investissement"
+    },
+    {
+      "source": "domaine-432",
+      "target": "statistique-433",
+      "relation": "enveloppe"
+    },
+    {
+      "source": "domaine-432",
+      "target": "statistique-434",
+      "relation": "programme"
+    },
+    {
+      "source": "domaine-432",
+      "target": "statistique-435",
+      "relation": "programme"
+    },
+    {
+      "source": "domaine-432",
+      "target": "statistique-436",
+      "relation": "programme"
+    },
+    {
+      "source": "domaine-432",
+      "target": "statistique-437",
+      "relation": "programme"
+    },
+    {
+      "source": "domaine-432",
+      "target": "statistique-438",
+      "relation": "programme"
+    },
+    {
+      "source": "domaine-432",
+      "target": "statistique-439",
+      "relation": "programme"
+    },
+    {
+      "source": "domaine-432",
+      "target": "statistique-440",
+      "relation": "programme"
+    },
+    {
+      "source": "domaine-432",
+      "target": "statistique-441",
+      "relation": "programme"
+    },
+    {
+      "source": "domaine-432",
+      "target": "statistique-442",
+      "relation": "programme"
+    },
+    {
+      "source": "territoire-287",
+      "target": "domaine-443",
+      "relation": "établissements"
+    },
+    {
+      "source": "domaine-443",
+      "target": "statistique-444",
+      "relation": "comptage"
+    },
+    {
+      "source": "domaine-443",
+      "target": "statistique-445",
+      "relation": "comptage"
+    },
+    {
+      "source": "domaine-443",
+      "target": "statistique-446",
+      "relation": "comptage"
+    },
+    {
+      "source": "domaine-443",
+      "target": "statistique-447",
+      "relation": "comptage"
+    },
+    {
+      "source": "domaine-443",
+      "target": "statistique-448",
+      "relation": "comptage"
+    },
+    {
+      "source": "domaine-443",
+      "target": "statistique-449",
+      "relation": "comptage"
+    },
+    {
+      "source": "domaine-443",
+      "target": "statistique-450",
+      "relation": "comptage"
+    },
+    {
+      "source": "domaine-443",
+      "target": "statistique-451",
+      "relation": "comptage"
+    },
+    {
+      "source": "domaine-443",
+      "target": "statistique-452",
+      "relation": "comptage"
+    },
+    {
+      "source": "domaine-443",
+      "target": "statistique-453",
+      "relation": "comptage"
+    },
+    {
+      "source": "domaine-443",
+      "target": "statistique-454",
+      "relation": "comptage"
+    },
+    {
+      "source": "racine-1",
+      "target": "domaine-455",
+      "relation": "classification économique"
+    },
+    {
+      "source": "domaine-455",
+      "target": "naf-456",
+      "relation": "code NAF"
+    },
+    {
+      "source": "domaine-455",
+      "target": "naf-457",
+      "relation": "code NAF"
+    },
+    {
+      "source": "domaine-455",
+      "target": "naf-458",
+      "relation": "code NAF"
+    },
+    {
+      "source": "domaine-455",
+      "target": "naf-459",
+      "relation": "code NAF"
+    },
+    {
+      "source": "domaine-455",
+      "target": "naf-460",
+      "relation": "code NAF"
+    },
+    {
+      "source": "domaine-455",
+      "target": "naf-461",
+      "relation": "code NAF"
+    },
+    {
+      "source": "domaine-455",
+      "target": "naf-462",
+      "relation": "code NAF"
+    },
+    {
+      "source": "domaine-455",
+      "target": "naf-463",
+      "relation": "code NAF"
+    },
+    {
+      "source": "domaine-455",
+      "target": "naf-464",
+      "relation": "code NAF"
+    },
+    {
+      "source": "domaine-455",
+      "target": "naf-465",
+      "relation": "code NAF"
+    },
+    {
+      "source": "domaine-455",
+      "target": "naf-466",
+      "relation": "code NAF"
+    },
+    {
+      "source": "domaine-455",
+      "target": "naf-467",
+      "relation": "code NAF"
+    },
+    {
+      "source": "domaine-455",
+      "target": "naf-468",
+      "relation": "code NAF"
+    },
+    {
+      "source": "domaine-455",
+      "target": "naf-469",
+      "relation": "code NAF"
+    },
+    {
+      "source": "domaine-455",
+      "target": "naf-470",
+      "relation": "code NAF"
+    },
+    {
+      "source": "domaine-455",
+      "target": "naf-471",
+      "relation": "code NAF"
+    },
+    {
+      "source": "domaine-455",
+      "target": "naf-472",
+      "relation": "code NAF"
+    },
+    {
+      "source": "domaine-455",
+      "target": "naf-473",
+      "relation": "code NAF"
+    },
+    {
+      "source": "domaine-455",
+      "target": "naf-474",
+      "relation": "code NAF"
+    },
+    {
+      "source": "domaine-455",
+      "target": "naf-475",
+      "relation": "code NAF"
+    },
+    {
+      "source": "domaine-455",
+      "target": "naf-476",
+      "relation": "code NAF"
+    },
+    {
+      "source": "domaine-455",
+      "target": "naf-477",
+      "relation": "code NAF"
+    },
+    {
+      "source": "domaine-455",
+      "target": "naf-478",
+      "relation": "code NAF"
+    },
+    {
+      "source": "racine-1",
+      "target": "domaine-479",
+      "relation": "référentiel technique"
+    },
+    {
+      "source": "domaine-479",
+      "target": "domaine-480",
+      "relation": "famille"
+    },
+    {
+      "source": "domaine-480",
+      "target": "ressource-481",
+      "relation": "élément"
+    },
+    {
+      "source": "domaine-480",
+      "target": "ressource-482",
+      "relation": "élément"
+    },
+    {
+      "source": "domaine-480",
+      "target": "ressource-483",
+      "relation": "élément"
+    },
+    {
+      "source": "domaine-480",
+      "target": "ressource-484",
+      "relation": "élément"
+    },
+    {
+      "source": "domaine-480",
+      "target": "ressource-485",
+      "relation": "élément"
+    },
+    {
+      "source": "domaine-480",
+      "target": "ressource-486",
+      "relation": "élément"
+    },
+    {
+      "source": "domaine-480",
+      "target": "ressource-487",
+      "relation": "élément"
+    },
+    {
+      "source": "domaine-480",
+      "target": "ressource-488",
+      "relation": "élément"
+    },
+    {
+      "source": "domaine-480",
+      "target": "ressource-489",
+      "relation": "élément"
+    },
+    {
+      "source": "domaine-480",
+      "target": "ressource-490",
+      "relation": "élément"
+    },
+    {
+      "source": "domaine-479",
+      "target": "domaine-491",
+      "relation": "famille"
+    },
+    {
+      "source": "domaine-491",
+      "target": "ressource-492",
+      "relation": "élément"
+    },
+    {
+      "source": "domaine-491",
+      "target": "ressource-493",
+      "relation": "élément"
+    },
+    {
+      "source": "domaine-491",
+      "target": "ressource-494",
+      "relation": "élément"
+    },
+    {
+      "source": "domaine-491",
+      "target": "ressource-495",
+      "relation": "élément"
+    },
+    {
+      "source": "domaine-479",
+      "target": "domaine-496",
+      "relation": "famille"
+    },
+    {
+      "source": "domaine-496",
+      "target": "ressource-497",
+      "relation": "élément"
+    },
+    {
+      "source": "domaine-496",
+      "target": "ressource-498",
+      "relation": "élément"
+    },
+    {
+      "source": "domaine-496",
+      "target": "ressource-499",
+      "relation": "élément"
+    },
+    {
+      "source": "domaine-496",
+      "target": "ressource-500",
+      "relation": "élément"
+    },
+    {
+      "source": "domaine-496",
+      "target": "ressource-501",
+      "relation": "élément"
+    },
+    {
+      "source": "domaine-496",
+      "target": "ressource-502",
+      "relation": "élément"
+    },
+    {
+      "source": "domaine-496",
+      "target": "ressource-503",
+      "relation": "élément"
+    },
+    {
+      "source": "domaine-479",
+      "target": "domaine-504",
+      "relation": "famille"
+    },
+    {
+      "source": "domaine-504",
+      "target": "ressource-505",
+      "relation": "élément"
+    },
+    {
+      "source": "domaine-504",
+      "target": "ressource-506",
+      "relation": "élément"
+    },
+    {
+      "source": "domaine-504",
+      "target": "ressource-507",
+      "relation": "élément"
+    },
+    {
+      "source": "domaine-504",
+      "target": "ressource-508",
+      "relation": "élément"
+    },
+    {
+      "source": "domaine-504",
+      "target": "ressource-509",
+      "relation": "élément"
+    },
+    {
+      "source": "domaine-504",
+      "target": "ressource-510",
+      "relation": "élément"
+    },
+    {
+      "source": "domaine-504",
+      "target": "ressource-511",
+      "relation": "élément"
+    },
+    {
+      "source": "domaine-504",
+      "target": "ressource-512",
+      "relation": "élément"
+    },
+    {
+      "source": "domaine-479",
+      "target": "domaine-513",
+      "relation": "famille"
+    },
+    {
+      "source": "domaine-513",
+      "target": "ressource-514",
+      "relation": "élément"
+    },
+    {
+      "source": "domaine-513",
+      "target": "ressource-515",
+      "relation": "élément"
+    },
+    {
+      "source": "domaine-513",
+      "target": "ressource-516",
+      "relation": "élément"
+    },
+    {
+      "source": "domaine-513",
+      "target": "ressource-517",
+      "relation": "élément"
+    },
+    {
+      "source": "domaine-513",
+      "target": "ressource-518",
+      "relation": "élément"
+    },
+    {
+      "source": "domaine-513",
+      "target": "ressource-519",
+      "relation": "élément"
+    },
+    {
+      "source": "domaine-513",
+      "target": "ressource-520",
+      "relation": "élément"
+    },
+    {
+      "source": "domaine-513",
+      "target": "ressource-521",
+      "relation": "élément"
+    },
+    {
+      "source": "domaine-513",
+      "target": "ressource-522",
+      "relation": "élément"
+    },
+    {
+      "source": "domaine-513",
+      "target": "ressource-523",
+      "relation": "élément"
+    },
+    {
+      "source": "domaine-513",
+      "target": "ressource-524",
+      "relation": "élément"
+    },
+    {
+      "source": "domaine-479",
+      "target": "domaine-525",
+      "relation": "famille"
+    },
+    {
+      "source": "domaine-525",
+      "target": "ressource-526",
+      "relation": "élément"
+    },
+    {
+      "source": "domaine-525",
+      "target": "ressource-527",
+      "relation": "élément"
+    },
+    {
+      "source": "domaine-525",
+      "target": "ressource-528",
+      "relation": "élément"
+    },
+    {
+      "source": "domaine-525",
+      "target": "ressource-529",
+      "relation": "élément"
+    },
+    {
+      "source": "domaine-525",
+      "target": "ressource-530",
+      "relation": "élément"
+    },
+    {
+      "source": "domaine-525",
+      "target": "ressource-531",
+      "relation": "élément"
+    },
+    {
+      "source": "domaine-525",
+      "target": "ressource-532",
+      "relation": "élément"
+    },
+    {
+      "source": "domaine-525",
+      "target": "ressource-533",
+      "relation": "élément"
+    },
+    {
+      "source": "domaine-525",
+      "target": "ressource-534",
+      "relation": "élément"
+    },
+    {
+      "source": "domaine-525",
+      "target": "ressource-535",
+      "relation": "élément"
+    },
+    {
+      "source": "domaine-479",
+      "target": "domaine-536",
+      "relation": "famille"
+    },
+    {
+      "source": "domaine-536",
+      "target": "ressource-537",
+      "relation": "élément"
+    },
+    {
+      "source": "domaine-536",
+      "target": "ressource-538",
+      "relation": "élément"
+    },
+    {
+      "source": "domaine-536",
+      "target": "ressource-539",
+      "relation": "élément"
+    },
+    {
+      "source": "domaine-536",
+      "target": "ressource-540",
+      "relation": "élément"
+    },
+    {
+      "source": "domaine-536",
+      "target": "ressource-541",
+      "relation": "élément"
+    },
+    {
+      "source": "domaine-536",
+      "target": "ressource-542",
+      "relation": "élément"
+    },
+    {
+      "source": "domaine-536",
+      "target": "ressource-543",
+      "relation": "élément"
+    },
+    {
+      "source": "domaine-536",
+      "target": "ressource-544",
+      "relation": "élément"
+    },
+    {
+      "source": "territoire-287",
+      "target": "domaine-545",
+      "relation": "analyse"
+    },
+    {
+      "source": "domaine-545",
+      "target": "statistique-546",
+      "relation": "échantillon concurrence"
+    },
+    {
+      "source": "domaine-545",
+      "target": "statistique-547",
+      "relation": "échantillon concurrence"
+    },
+    {
+      "source": "domaine-545",
+      "target": "statistique-548",
+      "relation": "échantillon concurrence"
+    },
+    {
+      "source": "domaine-545",
+      "target": "statistique-549",
+      "relation": "échantillon concurrence"
+    },
+    {
+      "source": "domaine-545",
+      "target": "statistique-550",
+      "relation": "échantillon concurrence"
+    },
+    {
+      "source": "domaine-545",
+      "target": "statistique-551",
+      "relation": "échantillon concurrence"
+    },
+    {
+      "source": "domaine-545",
+      "target": "statistique-552",
+      "relation": "échantillon concurrence"
+    },
+    {
+      "source": "domaine-545",
+      "target": "statistique-553",
+      "relation": "échantillon concurrence"
+    },
+    {
+      "source": "domaine-545",
+      "target": "statistique-554",
+      "relation": "échantillon concurrence"
+    },
+    {
+      "source": "domaine-545",
+      "target": "statistique-555",
+      "relation": "échantillon concurrence"
+    },
+    {
+      "source": "domaine-545",
+      "target": "opportunité-556",
+      "relation": "piste"
+    },
+    {
+      "source": "domaine-545",
+      "target": "opportunité-557",
+      "relation": "piste"
+    },
+    {
+      "source": "domaine-545",
+      "target": "opportunité-558",
+      "relation": "piste"
+    },
+    {
+      "source": "domaine-545",
+      "target": "opportunité-559",
+      "relation": "piste"
+    },
+    {
+      "source": "domaine-545",
+      "target": "opportunité-560",
+      "relation": "piste"
+    },
+    {
+      "source": "domaine-545",
+      "target": "opportunité-561",
+      "relation": "piste"
+    },
+    {
+      "source": "domaine-545",
+      "target": "opportunité-562",
+      "relation": "piste"
+    },
+    {
+      "source": "domaine-545",
+      "target": "opportunité-563",
+      "relation": "piste"
+    },
+    {
+      "source": "racine-1",
+      "target": "source-564",
+      "relation": "source à exploiter"
+    },
+    {
+      "source": "racine-1",
+      "target": "source-565",
+      "relation": "source à exploiter"
+    },
+    {
+      "source": "racine-1",
+      "target": "source-566",
+      "relation": "source à exploiter"
+    },
+    {
+      "source": "racine-1",
+      "target": "source-567",
+      "relation": "source à exploiter"
+    },
+    {
+      "source": "racine-1",
+      "target": "source-568",
+      "relation": "source à exploiter"
+    },
+    {
+      "source": "racine-1",
+      "target": "source-569",
+      "relation": "source à exploiter"
     }
-  ]
+  ],
+  "enrichmentNote": "Chiffres rapportés dans la discussion du 5–16 décembre 2026; non revérifiés dans cette opération"
 };
